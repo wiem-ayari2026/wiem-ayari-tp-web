@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV – Wiem AYARI</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 1. En-tête : photo + présentation -->
+  <header class="entete">
+    <img src="images/photo.svg" alt="Photo de profil de Wiem" class="photo">
+    <div class="presentation">
+      <h1>Wiem AYARI</h1>
+      <p>Étudiante en 2e année à l'ESEN La Manouba</p>
+      <p>Intéressée par le marketing digital et la création de sites web.</p>
+    </div>
+    <button type="button" id="bouton-theme">Mode sombre</button>
+  </header>
+
+  <!-- 2. Barre de navigation avec liens d'ancrage -->
+  <nav class="menu">
+    <ul>
+      <li><a href="#formation">Formation</a></li>
+      <li><a href="#experiences">Expériences</a></li>
+      <li><a href="#competences">Compétences</a></li>
+      <li><a href="#projets">Projets</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- 3. Formation -->
+    <section id="formation">
+      <h2>Formation</h2>
+      <article class="element">
+        <h3>Licence (en cours) – ESEN La Manouba</h3>
+        <p>2025 – aujourd'hui</p>
+      </article>
+      <article class="element">
+        <h3>Baccalauréat Économie et Gestion</h3>
+        <p>2025</p>
+      </article>
+    </section>
+
+    <!-- 4. Expériences / stages -->
+    <section id="experiences">
+      <h2>Expériences et stages</h2>
+      <article class="element">
+        <h3>Stage – Projet d'automatisation</h3>
+        <p>Traitement automatique de documents d'assurance.</p>
+      </article>
+      <article class="element">
+        <h3>Formation SQL – DataCamp</h3>
+        <p>Requêtes SQL et bases de données.</p>
+      </article>
+    </section>
+
+    <!-- 5. Compétences (barres animées en JavaScript) -->
+    <section id="competences">
+      <h2>Compétences</h2>
+      <div class="competence">
+        <p>HTML</p>
+        <div class="barre"><div class="niveau" data-niveau="80"></div></div>
+      </div>
+      <div class="competence">
+        <p>CSS</p>
+        <div class="barre"><div class="niveau" data-niveau="70"></div></div>
+      </div>
+      <div class="competence">
+        <p>JavaScript</p>
+        <div class="barre"><div class="niveau" data-niveau="50"></div></div>
+      </div>
+      <div class="competence">
+        <p>Marketing digital</p>
+        <div class="barre"><div class="niveau" data-niveau="75"></div></div>
+      </div>
+    </section>
+
+    <!-- 6. Projets (grille) -->
+    <section id="projets">
+      <h2>Projets</h2>
+      <div class="grille-projets">
+        <article class="carte">
+          <h3>To-Do List</h3>
+          <p>Application de gestion de tâches en JavaScript.</p>
+        </article>
+        <article class="carte">
+          <h3>Site de restaurant</h3>
+          <p>Site vitrine responsive avec menu hamburger.</p>
+        </article>
+        <article class="carte">
+          <h3>Fiche persona</h3>
+          <p>Persona marketing pour une marque de boisson bio.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 7. Formulaire de contact -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <form id="formulaire-contact" novalidate>
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" name="nom">
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email">
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+
+        <button type="submit">Envoyer</button>
+        <p id="message-formulaire"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>2026 - Wiem AYARI</p>
+  </footer>
+
+  <!-- Bouton retour en haut (caché au début) -->
+  <button type="button" id="bouton-haut" class="cache">Haut</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
