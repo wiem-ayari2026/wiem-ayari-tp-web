@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pierre – Feuille – Ciseaux</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Pierre – Feuille – Ciseaux</h1>
+    <p>Édition nuit étoilée - jouez contre l'ordinateur.</p>
+  </header>
+
+  <main class="jeu">
+    <!-- Scores -->
+    <section class="scores">
+      <p>Vous : <span id="score-joueur">0</span></p>
+      <p>Ordinateur : <span id="score-ordinateur">0</span></p>
+    </section>
+
+    <!-- Boutons pour choisir -->
+    <section class="choix">
+      <button type="button" id="pierre">Pierre</button>
+      <button type="button" id="feuille">Feuille</button>
+      <button type="button" id="ciseaux">Ciseaux</button>
+    </section>
+
+    <!-- Résultat -->
+    <p id="detail-manche">Choisissez un coup.</p>
+    <p id="resultat-manche"></p>
+
+    <button type="button" id="bouton-rejouer">Rejouer</button>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
