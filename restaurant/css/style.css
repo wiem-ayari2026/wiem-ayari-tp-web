@@ -1,0 +1,204 @@
+/* ===== Général ===== */
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background-color: #f2f8fb;
+  color: #333333;
+}
+
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 0 1rem;
+}
+
+h2 {
+  color: #1f6f8b;
+  text-align: center;
+}
+
+/* ===== En-tête et menu ===== */
+.entete {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 1rem 2rem;
+  background-color: #1f6f8b;
+}
+
+.logo {
+  margin: 0;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* Grand écran : menu horizontal */
+.menu {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  text-decoration: underline;
+}
+
+/* Le bouton hamburger est caché sur grand écran */
+#bouton-menu {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+/* ===== Accueil ===== */
+.accueil {
+  text-align: center;
+  padding: 4rem 1rem;
+  background-color: #bfe3f0;
+  border-radius: 0 0 20px 20px;
+}
+
+.accueil h1 {
+  color: #0f3d4f;
+}
+
+.bouton {
+  display: inline-block;
+  padding: 0.8rem 1.5rem;
+  background-color: #1f6f8b;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* ===== Carte des plats en grille ===== */
+.grille-plats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.plat {
+  background-color: white;
+  border-radius: 10px;
+  padding: 1rem;
+  text-align: center;
+  border: 2px solid #bfe3f0;
+  transition: background-color 0.3s, border-color 0.3s;
+}
+
+/* Effet au survol */
+.plat:hover {
+  background-color: #e3f1f8;
+  border-color: #1f6f8b;
+}
+
+.plat img {
+  width: 100%;
+  max-width: 200px;
+}
+
+.prix {
+  font-weight: bold;
+  color: #1f6f8b;
+  font-size: 1.2rem;
+}
+
+/* ===== Formulaire ===== */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-width: 400px;
+  margin: auto;
+}
+
+input {
+  padding: 0.6rem;
+  border: 1px solid #999999;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+form button {
+  padding: 0.7rem;
+  background-color: #1f6f8b;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.erreur {
+  color: #c0392b;
+}
+
+.succes {
+  color: #1e8449;
+}
+
+/* ===== Pied de page ===== */
+.pied {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+  padding: 1rem;
+  background-color: #0f3d4f;
+  color: white;
+}
+
+.pied h2 {
+  color: white;
+}
+
+/* ===== Tablette ===== */
+@media (max-width: 900px) {
+  .grille-plats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ===== Téléphone : menu hamburger ===== */
+@media (max-width: 600px) {
+  #bouton-menu {
+    display: block;
+  }
+
+  nav {
+    width: 100%;
+  }
+
+  /* Menu vertical et caché par défaut */
+  .menu {
+    display: none;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  /* Classe ajoutée par JavaScript pour ouvrir le menu */
+  .menu.ouvert {
+    display: flex;
+  }
+
+  .menu li {
+    padding: 0.7rem 0;
+    border-top: 1px solid #5a9bb3;
+  }
+
+  .grille-plats {
+    grid-template-columns: 1fr;
+  }
+}
