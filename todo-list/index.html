@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mon planning de révisions</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="application">
+    <header>
+      <h1>Mon planning de révisions</h1>
+      <p>Ma To-Do List pour préparer les examens de l'ESEN.</p>
+    </header>
+
+    <!-- Formulaire d'ajout : marche avec le bouton ET avec la touche Entrée -->
+    <form id="formulaire-tache">
+      <label for="nouvelle-tache">Nouvelle tâche</label>
+      <div class="ligne-ajout">
+        <input type="text" id="nouvelle-tache" placeholder="Ex : réviser les statistiques">
+        <button type="submit">Ajouter</button>
+      </div>
+      <p id="message-erreur" class="erreur"></p>
+    </form>
+
+    <!-- Nombre de tâches restantes -->
+    <p id="compteur">0 tâche restante</p>
+
+    <!-- La liste est remplie par JavaScript -->
+    <ul id="liste-taches"></ul>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
