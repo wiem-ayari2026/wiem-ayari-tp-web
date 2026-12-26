@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Convertisseur de cuisine</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="convertisseur">
+    <header>
+      <h1>Convertisseur de cuisine</h1>
+      <p>Pour suivre une recette sans se tromper.</p>
+    </header>
+
+    <section class="formulaire">
+      <!-- 1. Choix de la catégorie -->
+      <label for="categorie">Catégorie</label>
+      <select id="categorie">
+        <option value="masse">Masse (farine, sucre)</option>
+        <option value="volume">Volume (eau, lait)</option>
+        <option value="temperature">Température du four</option>
+      </select>
+
+      <!-- 2. Valeur à convertir -->
+      <label for="valeur">Valeur à convertir</label>
+      <input type="text" id="valeur" placeholder="Ex : 12.5">
+
+      <!-- 3. Unités de départ et d'arrivée + bouton inverser -->
+      <div class="ligne-unites">
+        <div>
+          <label for="unite-depart">De</label>
+          <select id="unite-depart"></select>
+        </div>
+        <button type="button" id="bouton-inverser">Inverser</button>
+        <div>
+          <label for="unite-arrivee">Vers</label>
+          <select id="unite-arrivee"></select>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Résultat affiché automatiquement -->
+    <p id="resultat" class="resultat">Saisissez une valeur.</p>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
